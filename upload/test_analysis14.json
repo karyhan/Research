@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The image features a smooth gradient transitioning from deep purple on the left to vibrant red in the center, then to bright orange and yellow on the right. It has a modern, minimalist aesthetic with a clean, uncluttered design. However, the color palette is bold and saturated (purple, red, orange, yellow) rather than warm brown/beige/cream tones. The mood is energetic and dynamic, evoking feelings of intensity and transition, but not the subtle, introspective tone typically associated with falling out of love.  \n\nFor a research presentation website about falling out of love, the image’s vibrant colors and energetic mood may clash with the theme’s nuanced, somber, or reflective nature. A more subdued, neutral palette would better complement the topic.  \n\nSuitability rating: 3/10.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1773009985,
+  "id": "202603090646185455b72af7394d67",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603090646185455b72af7394d67",
+  "usage": {
+    "completion_tokens": 166,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 649,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 815
+  }
+}

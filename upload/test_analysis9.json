@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The image is a nighttime cityscape with tall buildings, illuminated streets, and a dark, moody atmosphere dominated by cool tones (blues, blacks, and neon lights). It lacks the warm brown/beige/cream tones and minimalist aesthetic described. The mood is urban, bustling, and somewhat impersonal, with a focus on city life rather than emotional subtlety.  \n\nFor a research presentation website about \"falling out of love,\" the image’s cold, impersonal urban vibe clashes with the intimate, reflective tone needed. It does not evoke the warmth, simplicity, or emotional resonance required for such a topic.  \n\n**Suitability rating: 2/10** (poor match for the theme and aesthetic needs).",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1773009907,
+  "id": "2026030906450058310773493e4bef",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "2026030906450058310773493e4bef",
+  "usage": {
+    "completion_tokens": 150,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 620,
+    "prompt_tokens_details": {
+      "cached_tokens": 7
+    },
+    "total_tokens": 770
+  }
+}

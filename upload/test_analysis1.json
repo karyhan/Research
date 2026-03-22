@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "The image has a modern, aesthetic, minimalist feel with warm brown/beige/cream tones. The mood is contemplative, introspective, and slightly melancholic, with a sense of solitude and reflection. It would work well as a subtle background image for a research presentation website about falling out of love, as it evokes feelings of isolation, introspection, and emotional distance. Rating: 8/10.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1773009804,
+  "id": "20260309064320cda8592286b248cd",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260309064320cda8592286b248cd",
+  "usage": {
+    "completion_tokens": 86,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 620,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 706
+  }
+}
